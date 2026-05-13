@@ -5,5 +5,6 @@ public class HelloWorld {
    {
        System.out.println("Hello World!");
        System.out.println("Have a great day!");
+       System.out.println("Test");
    }
 }
